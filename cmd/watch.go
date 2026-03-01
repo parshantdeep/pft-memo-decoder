@@ -27,7 +27,7 @@ The tool connects to the Post Fiat testnet WebSocket, subscribes to the
 given address, and prints decoded memos as they arrive.
 
 Example:
-  pft-memo-decoder watch --address rKHwwPqA7EKaeaTbRJ6DfbhLUarSXshcfK`,
+  pft-memo-decoder watch --address rYourWalletAddress`,
 	Run: func(cmd *cobra.Command, args []string) {
 		if watchAddress == "" {
 			fmt.Fprintln(os.Stderr, "Error: --address flag is required")

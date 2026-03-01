@@ -51,13 +51,13 @@ Output:
 ### Watch live transactions for a wallet
 
 ```bash
-pft-memo-decoder watch --address rKHwwPqA7EKaeaTbRJ6DfbhLUarSXshcfK
+pft-memo-decoder watch --address rYourWalletAddress
 ```
 
 This subscribes to the Post Fiat testnet WebSocket and prints decoded memos in real time. Use `--compact` for one JSON object per line (useful for piping).
 
 ```bash
-pft-memo-decoder watch --address rKHwwPqA7EKaeaTbRJ6DfbhLUarSXshcfK --compact
+pft-memo-decoder watch --address rYourWalletAddress --compact
 ```
 
 ### Look up a specific transaction
